@@ -12,10 +12,9 @@ pnpm --filter @pawpass/web dev
 ## Store links and the "Get the app" pop up
 
 - "Get the app" in the header opens a pop up with the download buttons (the download section and the hero use
-  the same buttons). The Android app is live, so its button links to Google Play (the default in `lib/stores.ts`,
-  or `NEXT_PUBLIC_PLAY_STORE_URL`). The iPhone app is not live yet, so its button shows "Coming soon" and is not a
-  link. Each store is handled on its own. When the iPhone app is live, set `NEXT_PUBLIC_APP_STORE_URL` and its button
-  links out and the "coming soon" notes disappear.
+  the same buttons). Both apps are live, so both buttons link out: Android to Google Play and iPhone to the App Store (the
+  defaults in `lib/stores.ts`, or `NEXT_PUBLIC_PLAY_STORE_URL` and `NEXT_PUBLIC_APP_STORE_URL` to override). A store
+  with no link shows "Coming soon" and is not a link, and the notes under the buttons say which one is coming.
 - There is no email form. The `waitlist_signups` table and its policies still exist in Supabase, unused by this site.
 - The design has a QR code. A real one needs the final store link, so it is left out until then.
 

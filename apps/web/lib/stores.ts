@@ -1,11 +1,12 @@
 /**
- * Where the apps are. The Android app is live on Google Play. The iPhone app is not yet: set
- * NEXT_PUBLIC_APP_STORE_URL when it is, and its button becomes a link by itself. Each store is handled on its
- * own, so one being live never waits for the other.
+ * Where the apps are. Both are live: Google Play for Android, the App Store for iPhone. Set
+ * NEXT_PUBLIC_PLAY_STORE_URL or NEXT_PUBLIC_APP_STORE_URL to point a button somewhere else. A store with no link
+ * shows "Coming soon" and is not a link. Each store is handled on its own.
  */
 export const PLAY_STORE_URL =
   process.env.NEXT_PUBLIC_PLAY_STORE_URL || "https://play.google.com/store/apps/details?id=com.ourpawpass.app";
-export const APP_STORE_URL = process.env.NEXT_PUBLIC_APP_STORE_URL || "";
+export const APP_STORE_URL =
+  process.env.NEXT_PUBLIC_APP_STORE_URL || "https://apps.apple.com/app/ourpawpass/id6835451629";
 
 /** True when every store link is set. */
 export const STORES_LIVE = Boolean(APP_STORE_URL && PLAY_STORE_URL);

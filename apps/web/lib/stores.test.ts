@@ -28,3 +28,14 @@ describe("store links", () => {
     }
   });
 });
+
+describe("the default store links", () => {
+  it("point at the live listings, so both buttons are links", async () => {
+    const stores = await import("./stores");
+    expect(stores.APP_STORE_URL).toBe("https://apps.apple.com/app/ourpawpass/id6835451629");
+    expect(stores.PLAY_STORE_URL).toContain("com.ourpawpass.app");
+    expect(stores.STORES_LIVE).toBe(true);
+    expect(stores.storesNote()).toBeNull();
+    expect(stores.heroStoresLine()).toBe("Free · iOS and Android");
+  });
+});
