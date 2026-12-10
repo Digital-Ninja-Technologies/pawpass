@@ -200,8 +200,8 @@ function Screen({ i, lt }: { i: number; lt: number }) {
           <h3 className="ob-h">Bingo&apos;s health so far</h3>
           <p className="ob-p">Add past vaccines so we can schedule what&apos;s next.</p>
           <div className="ob-scan">
-            <b>Scan vaccine card</b>
-            <small>Snap the paper card, we&apos;ll read the dates</small>
+            <b>Add a vaccine</b>
+            <small>Pick the vaccine and the date it was given</small>
           </div>
           <div className="ob-list">
             <Opt
@@ -254,7 +254,6 @@ function Screen({ i, lt }: { i: number; lt: number }) {
           <p className="ob-label">Remind me by</p>
           <div className="ob-chips">
             <span className={lt >= 8 ? "on" : ""}>App notifications</span>
-            <span className={lt >= 14 ? "on" : ""}>WhatsApp</span>
             <span>Email</span>
           </div>
         </>

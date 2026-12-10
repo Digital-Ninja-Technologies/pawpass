@@ -14,7 +14,7 @@ const PAINS = [
   {
     q: "“Where did I keep that vaccine card?”",
     t: "Every record, in your phone",
-    b: "Snap the old paper card once. We set the reminders for boosters, deworming and flea treatment.",
+    b: "Add each vaccine once, from the old paper card. We set the reminders for boosters, deworming and flea treatment.",
   },
   {
     q: "“Which vet is open at this hour?”",

@@ -50,9 +50,9 @@ export const TABS: { id: TabId; label: string; title: string; body: string; poin
     title: "A passport for every pet",
     body: "All their vaccines, treatments and vet visits in one place, with reminders that actually arrive on time.",
     points: [
-      "Snap the paper card, we read the dates",
-      "Reminders by push, email or WhatsApp",
-      "Share records with any vet by QR code",
+      "Add each vaccine once, we set the next reminder",
+      "Reminders by app notification or email",
+      "Share records with any vet by QR code or WhatsApp",
     ],
   },
   {

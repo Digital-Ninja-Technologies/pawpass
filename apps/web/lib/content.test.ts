@@ -18,3 +18,14 @@ describe("landing content", () => {
     expect(JSON.stringify({ TABS, FAQS })).not.toContain("$");
   });
 });
+
+describe("what the site promises matches what the app does", () => {
+  const text = JSON.stringify({ TABS, FAQS });
+  it("does not promise card scanning or WhatsApp reminders", () => {
+    expect(text).not.toMatch(/scan|read the dates|snap the/i);
+    expect(text).not.toMatch(/reminders? by [^"]*whatsapp/i);
+  });
+  it("still says what is real: share by QR code or WhatsApp", () => {
+    expect(text).toContain("QR code or WhatsApp");
+  });
+});
